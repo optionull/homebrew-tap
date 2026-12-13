@@ -1,8 +1,8 @@
 # Written by trim's release workflow from packaging/homebrew/trim.rb in https://github.com/optionull/trim;
 # change it there, not here.
 cask "trim" do
-  version "0.1.1"
-  sha256 "17140a78551e4452ac27efbc768d08d044b8c81b57c261056acd38f5c3692c27"
+  version "0.1.2"
+  sha256 "4198a0a4c868b4b0e0df57be44806ef2795d8e1fd14080d22abdc9d316a44863"
 
   url "https://github.com/optionull/trim/releases/download/v#{version}/Trim-arm64.zip"
   name "Trim"
